@@ -169,7 +169,7 @@
     },
     "bateau3": {
       "date": "Nov 9, 2026",
-      "text": "Le Bateau ivre",
+      "text": "Le Bateau ivre, by Suno",
       "duration": "3:30",
       "media": [
         {
@@ -177,6 +177,12 @@
           "url": "https://www.facebook.com/christophe.thiebaud/videos/1162917519509276/",
           "id": "https%3A%2F%2Fwww.facebook.com%2Fchristophe.thiebaud%2Fvideos%2F1162917519509276%2F",
           "title": "Un arrangement généré par Suno de ma musique pour \"Le Bateau ivre\" d'Arthur Rimbaud."
+        },
+        {
+          "type": "suno",
+          "url": "https://suno.com/s/QEtB3AbmPKMkLzyA",
+          "id": "https://suno.com/s/QEtB3AbmPKMkLzyA",
+          "title": "Listen on Suno"
         }
       ]
     },
